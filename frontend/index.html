@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARC Solver Interface</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 ARC Task Solver</h1>
+
+    <input type="file" id="fileInput" accept=".json" />
+    <button onclick="submitTask()">Predict</button>
+
+    <div id="result" class="result-box">
+      <h3>Prediction Output:</h3>
+      <pre id="predictionBox">No prediction yet</pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
